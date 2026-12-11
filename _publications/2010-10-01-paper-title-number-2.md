@@ -9,6 +9,6 @@ venue: 'Chemical Engineering Journal'
 paperurl: 'https://doi.org/10.1016/j.cej.2023.143577'
 citation: 'Saccardo, A., Felices Rando, B., Sforza, E., &amp; Bezzo, F. (2023). &quot;Droop model identification via model-based design of experiments to describe microalgae nitrogen uptake in continuous photobioreactors.&quot; <i>Chemical Engineering Journal</i>. 468, 143577.'
 ---
-slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
+<!--slidesurl: 'https://academicpages.github.io/files/slides2.pdf'-->
 The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
 -->
