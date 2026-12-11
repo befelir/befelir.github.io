@@ -7,15 +7,15 @@ redirect_from:
   - /about.html
 ---
 
-I am a chemical and environmental engineer with a PhD and 2 years of research experience in bioprocess modelling, techno-economic analysis (TEA) and life cycle assessment (LCA). I use data analysis and modelling to evaluate the economic and environmental performance of emerging technologies, to translate complex information into insights that inform research directions and investment decisions.
+I am a chemical and environmental engineer with a PhD and 2 years of postdoctoral research experience. I have worked in bioprocess modelling, techno-economic analysis (TEA) and life cycle assessment (LCA). I use data analysis and modelling to evaluate the economic and environmental performance of emerging technologies, to translate complex information into insights that inform research directions and investment decisions.
 
-During my PhD at University of Padova, I modelled the effects of light intensity and temperature on photosynthetic cells (microalgae) in continuous photobioreactors. During my postdoc at Imperial College London, I built process flowsheets in SuperPro Designer for mammalian cell cultivation processes (cultivated meat), to analyse the process' economic and environmental performance (TEA and LCA).
+During my PhD at the University of Padova, I modelled the effects of light intensity and temperature on photosynthetic cells (microalgae) in continuous photobioreactors. During my postdoc at Imperial College London, I built process flowsheets in SuperPro Designer for mammalian cell cultivation processes (cultivated meat), to analyse their economic and environmental performance (TEA and LCA).
 
-I currently work as a freelance modelling consultant, and training AI agents in specific engineering tasks.
+I currently work as a freelance modelling consultant and contribute to the training of AI agents in specialised engineering tasks.
 
 I am interested in projects where TEA, LCA, process/systems modelling and data analysis can help to resolve sustainability challenges, from sustainable biomanufacturing and alternative proteins to broader sustainability programmes, resource efficiency and climate/nature‑related investments. 
-I also really enjoy writing about scientific research and broader subjects such as sustainability challenges, as well as taking part in science outreach events.
 
+I also really enjoy writing about scientific research and broader subjects such as sustainability challenges, as well as taking part in science outreach events.
 <!--Professional trajectory
 ======-->
 
