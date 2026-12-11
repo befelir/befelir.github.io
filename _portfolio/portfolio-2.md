@@ -1,9 +1,9 @@
 ---
-title: "The DigitAlgaesation Project newsletter"
-excerpt: "I was one of the Early Stage Researchers (ESR) of the DigitAlgaesation project, an EU-funded Horizon 2020 research and training project (Marie Skłodowska-Curie grant No. 955520) created with the goal of developing digital monitoring, modelling, and control tools to optimise microalgae cultivation.<br/><br/>The project included a newsletter that was published quarterly between the years 2021 and 2025, while the project was active.<br/><br/><a href='/files/02_Newsletter_Digitalgaesation_all_articles.pdf'><img src='/images/02_Newsletter_Digitalgaesation_all_articles-images-0.jpg' width='250'></a>"
+title: "The DIInforma"
+excerpt: "DIINFORMA is the quarterly science communication magazine of the Department of Industrial Engineering (DII) at the University of Padova. Established in 2014, its aim is to showcase the wide range of scientific research and technological development activities carried out in the department's laboratories. I contributed a short article about my research activities as a PhD student in the July 2024 issue (page 6).<br/><br/><a href='/files/01_Newsletter_DIInforma_luglio_2024.pdf'><img src='/images/01_Newsletter_DIInforma_luglio_2024-images-0.jpg' width='250'></a>"
 collection: portfolio
-date: 2024-10-17
+date: 2024-07-15
 ---
-[Download the PDF](/files/02_Newsletter_Digitalgaesation_all_articles.pdf)
+[Download the PDF](/files/01_Newsletter_DIInforma_luglio_2024.pdf)
 
-<iframe src="/files/02_Newsletter_Digitalgaesation_all_articles.pdf" width="100%" height="800px"></iframe>
+<iframe src="/files/01_Newsletter_DIInforma_luglio_2024.pdf" width="100%" height="800px"></iframe>
