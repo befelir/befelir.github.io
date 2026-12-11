@@ -1,5 +1,5 @@
 ---
-title: "Droop model identification via model-based design of experiments to describe microalgae nitrogen uptake in continuous photobioreactors"
+title: 'Droop model identification via model-based design of experiments to describe microalgae nitrogen uptake in continuous photobioreactors'
 collection: publications
 category: manuscripts
 permalink: /publication/2010-10-01-paper-title-number-2
