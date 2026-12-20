@@ -15,7 +15,7 @@ I currently work as a freelance modelling consultant and contribute to the train
 
 I am interested in projects where TEA, LCA, process/systems modelling and data analysis can help to resolve sustainability challenges, from sustainable biomanufacturing and alternative proteins to broader sustainability programmes, resource efficiency and climate/nature‑related investments. 
 
-I also really enjoy writing about scientific research and broader subjects such as sustainability challenges, as well as taking part in science outreach events.
+I also really enjoy writing about scientific research and broader subjects such as sustainability challenges, as well as taking part in science outreach events. Check out my "Talks" and "Portfolio" tabs to learn more about my activities in science communication!
 <!--Professional trajectory
 ======-->
 
