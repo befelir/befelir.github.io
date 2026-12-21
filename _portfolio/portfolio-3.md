@@ -1,7 +1,7 @@
 ---
 title: "Lab-grown meat: What are the innovation priorities needed to make it economically and environmentally viable?"
 permalink: /portfolio/lab-grown-newsletter/
-excerpt: "While working as an early-career researcher of the National Alternative Protein Innovation Centre (NAPIC) at Imperial College London, I carried out a study that analyses how key process design decisions affect the economic and environmental viability of cultivated meat. The work is part of a manuscript in preparation and point to where innovation should focus. A short summary with the key take-away points is available as a PDF below.<br/><br/><a href='/portfolio/lab-grown-newsletter/'><img src='/images/03_cultivated_meat_newsletter_article-imagen.jpg' width='250'></a>"
+excerpt: "While I was working as an early-career researcher at Imperial College London and within the National Alternative Protein Innovation Centre (NAPIC), I carried out a study that analysed how key process design decisions affect the economic and environmental viability of lab-grown meat (or _cultivated meat_). The results point to where innovation should focus to make cultivated meat economically and environmentally viable, and the whole analysis is described in full depth in a manuscript that is currently under review.<br/><br/>The PDF below contains a summary of the key take-away points of this work.<br/><br/><a href='/portfolio/lab-grown-newsletter/'><img src='/images/03_cultivated_meat_newsletter_article-imagen.jpg' width='250'></a>"
 collection: portfolio
 date: 2026-12-20
 ---
