@@ -5,7 +5,7 @@ var addressPoints = [
     2.3483915
   ],
   [
-    "Microalgae and digital technologies for a more sustainable future<br />Sala Rossini, Caff\u00e8 Pedrocchi; Padua, Italy",
+    "Science Week 2022: The DigitAlgaesation project<br />Sala Rossini, Caff\u00e8 Pedrocchi; Padua, Italy",
     45.3984286,
     11.8956801
   ],
