@@ -1,5 +1,5 @@
 ---
-title: "Photoacclimation strategies in Phaeodactylum tricornutum biofilms"
+title: "Photoacclimation strategies in _Phaeodactylum tricornutum_ biofilms"
 collection: publications
 category: manuscripts
 permalink: /publication/2009-10-01-paper-title-number-1
@@ -13,5 +13,3 @@ citation: 'Felices-Rando, B., Sforza, E., Bezzo, F., Lopes, F., Fanesi, A. (2025
 <!--slidesurl: 'https://academicpages.github.io/files/slides1.pdf'-->
 <!--bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'-->
 ---
-
--->
