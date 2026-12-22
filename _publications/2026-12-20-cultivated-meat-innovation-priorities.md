@@ -1,7 +1,7 @@
 ---
-title: "Innovation priorities for economic and sustainable cultivated meat production at scale"
+title: "Innovation priorities for economic and sustainable cultivated meat production at scale (_in preparation_)"
 collection: publications
-category: inprogress
+category: manuscripts
 permalink: /publication/cultivated-meat-innovation-priorities
 excerpt: 'This study analyses how key process design decisions affect the economic and environmental viability of cultivated meat, and where innovation should focus.'
 date: 2026-12-20
