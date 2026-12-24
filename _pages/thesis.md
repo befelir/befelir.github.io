@@ -19,7 +19,7 @@ To address these challenges, my thesis focused on improving cultivation methods 
 
 ## Some memories from my PhD years
 
-### The pretty _T. obliquus_ under the microscope
+### The beautiful _T. obliquus_ under the microscope
 
 ![Tetradesmus obliquus cells under the microscope](/images/t-obliquus.JPG)
 
