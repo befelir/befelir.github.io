@@ -3,7 +3,7 @@ title: "Short tales"
 permalink: /tales/
 author_profile: true
 ---
-These are the tales I wrote for the tale-writing contest of my lab, the CAPE-Lab, at the Department of Industrial Engineering, University of Padova. Each year we were all given one sentence, so all of our tales started from that same sentence.
+These are the tales I wrote for the tale-writing contest of my lab, the CAPE-Lab, at the Department of Industrial Engineering, University of Padova. Each year we were all given one sentence, so all of our tales started from that same sentence. In 2023, I won the first prize! (so proud)
 
 ### [A very bad hangover](/tales/a-very-bad-hangover/)
 
