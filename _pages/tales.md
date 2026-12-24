@@ -9,7 +9,7 @@ These are the tales I wrote for the tale-writing contest of my lab, the CAPE-Lab
 
 2023 · First prize
 
-<img src="/images/CAPE-Tale_certificate_2023.jpg" alt="First prize certificate, CAPE-Tale 2023" style="display: block; width: 50%; margin: 0 auto 1.5em;">
+<img src="/images/CAPE-Tale_certificate_2023.jpg" alt="First prize certificate, CAPE-Tale 2023" style="display: block; width: 50%; margin: 0 0 1.5em 0;">
 
 **Tales from other years**
 
