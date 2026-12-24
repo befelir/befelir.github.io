@@ -26,7 +26,7 @@ To address these challenges, my thesis focused on improving cultivation methods 
 ### A terrible finding: a rotifer eating my cells
 
 <video controls muted playsinline preload="metadata" style="max-width: 100%;">
-  <source src="/files/rotifer.mp4" type="video/mp4">
+  <source src="/files/03-rotifera.mp4" type="video/mp4">
   Your browser does not support this video. <a href="/files/rotifer.mp4">Download it here</a>.
 </video>
 
