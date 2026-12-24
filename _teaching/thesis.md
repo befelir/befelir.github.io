@@ -21,7 +21,7 @@ To address these challenges, my thesis focused on improving cultivation methods 
 
 ### The pretty _T. obliquus_ under the microscope
 
-![Tetradesmus obliquus cells under the microscope](/images/t-obliquus.jpg)
+![Tetradesmus obliquus cells under the microscope](/images/t-obliquus.JPG)
 
 ### A terrible finding: a rotifer eating my cells
 
