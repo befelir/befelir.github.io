@@ -18,7 +18,7 @@ I am interested in projects where process systems engineering tools such as mode
 I also really enjoy writing about scientific research and sustainability challenges, as well as taking part in science outreach activities. You can find out more about my science communication work in the "Talks" and "Portfolio" tabs.
 
 Beyond research and engineering, I have a bit of a creative side too :D <br>
-I've experimented with story writing and even won the first prize in my lab's writing competition once! You can find some of my tales in the "Short Tales" tab.
+I've experimented with story writing and even won the first prize in my lab's writing competition once! You can find some of my tales in the "Short tales" tab.
 <!--Professional trajectory
 ======-->
 
