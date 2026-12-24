@@ -9,13 +9,17 @@ redirect_from:
 
 I am a chemical and environmental engineer with a PhD and 2 years of postdoctoral research experience. I have worked in bioprocess modelling, techno-economic analysis (TEA) and life cycle assessment (LCA). I use data analysis and modelling to evaluate the economic and environmental performance of emerging technologies, to translate complex information into insights that inform research directions and investment decisions.
 
-During my PhD at the University of Padova, I modelled the effects of light intensity and temperature on photosynthetic cells (microalgae) in continuous photobioreactors. During my postdoc at Imperial College London, I built process flowsheets in SuperPro Designer for mammalian cell cultivation processes (cultivated meat), to analyse their economic and environmental performance (TEA and LCA).
+During my PhD at the University of Padova, I modelled the effects of light intensity and temperature on photosynthetic cells (microalgae) in continuous photobioreactors. You can find a short overview and a link to the repository in the “PhD thesis” tab. After that, I worked as a Research Associate at Imperial College London, where I built process flowsheets in SuperPro Designer for mammalian cell cultivation processes (cultivated meat), to analyse their economic and environmental performance (TEA and LCA).
 
-I currently work as a freelance modelling consultant and contribute to the training of AI agents in specialised engineering tasks.
+I currently work as a freelance modelling consultant and contribute to the training of AI agents in specialised engineering tasks at DataAnnotation.
 
-I am interested in projects where TEA, LCA, process/systems modelling and data analysis can help to resolve sustainability challenges, from sustainable biomanufacturing and alternative proteins to broader sustainability programmes, resource efficiency and climate/nature‑related investments. 
+I am interested in projects where process systems engineering tools such as modelling, TEA and LCA can be applied to understand how processes work, and to identify opportunities for improvement in terms of product quality, profitability, and sustainability.
 
-I also really enjoy writing about scientific research and broader subjects such as sustainability challenges, as well as taking part in science outreach events. Check out my "Talks" and "Portfolio" tabs to learn more about my activities in science communication!
+I also really enjoy writing about scientific research and sustainability challenges, as well as taking part in science outreach activities. You can find out more about my science communication work in the "Talks" and "Portfolio" tabs.
+
+Beyond research and engineering, I have a bit of a creative side too :D
+I've experimented with story writing and even won first prize in my lab's writing competition once! 
+You can find some of my tales in the "Short Tales" tab.
 <!--Professional trajectory
 ======-->
 
