@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a chemical and environmental engineer with a PhD and 2 years of postdoctoral research experience. I have worked in bioprocess modelling, techno-economic analysis (TEA) and life cycle assessment (LCA). I use data analysis and modelling to evaluate the economic and environmental performance of emerging technologies, to translate complex information into insights that inform research directions and investment decisions.
+I am a chemical and environmental engineer with a PhD and 2 years of postdoctoral research experience. I have worked in bioprocess modelling, techno-economic analysis (TEA) and life cycle assessment (LCA) of biomanufacturing processes. I use data analysis and modelling to evaluate the economic and environmental performance of emerging technologies, to translate complex information into insights that inform research directions and investment decisions.
 
-During my PhD at the University of Padova, I modelled the effects of light intensity and temperature on photosynthetic cells (microalgae) in continuous photobioreactors. You can find a short overview and a link to the repository in the “PhD thesis” tab. After that, I worked as a Research Associate at Imperial College London, where I built process flowsheets in SuperPro Designer for mammalian cell cultivation processes (cultivated meat), to analyse their economic and environmental performance (TEA and LCA).
+During my PhD at the University of Padova, I modelled the effects of light intensity and temperature on photosynthetic cells (microalgae), cultivated in continuous photobioreactors. You can find a short overview and a link to the repository in the “PhD thesis” tab. After that, I worked as a Research Associate at Imperial College London, where I built process flowsheets in SuperPro Designer for mammalian cell cultivation processes (lab-grown meat), to analyse their economic and environmental performance (TEA and LCA).
 
 I currently work as a freelance modelling consultant and contribute to the training of AI agents in specialised engineering tasks at DataAnnotation.
 
