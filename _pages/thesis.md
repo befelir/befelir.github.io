@@ -1,5 +1,5 @@
 ---
-title: "PhD Thesis"
+title: "PhD thesis"
 permalink: /thesis/
 author_profile: true
 ---
