@@ -12,8 +12,8 @@ I don’t want to get out of bed but I feel extremely thirsty. Frankly, this abs
 
 Lord this thirst is becoming unbearable. I head to the kitchen and pour myself a glass of water. I gulp it down, but I need more. I take a second one. 3, 4, 5, 6, 7... But my thirst remains, it feels like I’m only drinking air. If I keep doing this I will drain the whole city. This is strange… Someone knocks on my door. It must be my idiotic neighbour, let’s see what he wants to complain about today. I open the door and there he is in his striped nightgown. I really hope he is wearing something underneath. He starts to talk but all I can hear is the beating of his heart, pumping his blood through all the veins in his body. Before I realise, my mouth is full of blood and his body lies on the floor of the hallway, lifeless. Finally my thirst has been quenched. But now I have another problem…
 
-<figure style="width: 60%; margin: 1.5em auto;">
-  <img src="/images/absinthe.jpg" alt="Vintage poster of a black cat drinking absinthe" style="width: 50%;">
+<figure style="display: block; width: 290px; max-width: 100%; margin: 1.5em 0;">
+  <img src="/images/absinthe.jpg" alt="Vintage poster of a black cat drinking absinthe" style="display: block; width: 100%;">
   <figcaption style="text-align: center; font-size: 0.8em;">Image: <a href="https://fineartamerica.com/featured/bourgeois-freres-1902-cat-drinking-absinthe-vintage-poster-art-vertigo-creative.html">“Bourgeois Freres 1902 - Cat Drinking Absinthe”</a>, digital artwork by Vertigo Creative, via Fine Art America</figcaption>
 </figure>
 
