@@ -1,7 +1,7 @@
 ---
 title: "Innovation priorities for economic and sustainable cultivated meat production at scale"
 excerpt: |
-  On 18 June 2026, I took part in #ChemEngShowcase26, hosted by the Department of Chemical Engineering at Imperial College London.
+  On 18 June 2026, I took part in the Chemical Engineering Showcase 26, hosted by the Department of Chemical Engineering at Imperial College London.
 
   I presented a poster titled *Innovation priorities for economic and sustainable cultivated meat production at scale*, which brought together the research I had carried out over the previous year (2025–2026) within the National Alternative Protein Innovation Centre (NAPIC).
 
