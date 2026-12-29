@@ -10,14 +10,24 @@ var addressPoints = [
     14.2487679
   ],
   [
+    "Process systems engineering for affordable and sustainable alternative proteins<br />NAPIC Inaugural Conference, University of Sheffield; Sheffield, UK",
+    53.3806626,
+    -1.4702278
+  ],
+  [
     "Science Week 2022: The DigitAlgaesation project<br />Sala Rossini, Caff\u00e8 Pedrocchi; Padua, Italy",
     45.3984286,
     11.8956801
   ],
   [
     "Microalgae: what they are, why they matter, and the role of engineering in their production<br />Colegio de Espa\u00f1a, Cit\u00e9 Universitaire; Paris, France",
-    48.8588897,
-    2.320041
+    48.8534951,
+    2.3483915
+  ],
+  [
+    "Innovation priorities for economic and sustainable cultivated meat production at scale<br />Department of Chemical Engineering, Imperial College London; London, UK",
+    51.5074456,
+    -0.1277653
   ],
   [
     "Combined effect of light and temperature on microalgal biomass cultivation: comparison of empirical and mechanistic models<br />AlgalBBB 2024, Hilton Clearwater Beach; Clearwater, Florida, USA",
