@@ -16,8 +16,8 @@ var addressPoints = [
   ],
   [
     "Microalgae: what they are, why they matter, and the role of engineering in their production<br />Colegio de Espa\u00f1a, Cit\u00e9 Universitaire; Paris, France",
-    48.8534951,
-    2.3483915
+    48.8588897,
+    2.320041
   ],
   [
     "Combined effect of light and temperature on microalgal biomass cultivation: comparison of empirical and mechanistic models<br />AlgalBBB 2024, Hilton Clearwater Beach; Clearwater, Florida, USA",
