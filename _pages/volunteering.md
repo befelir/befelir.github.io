@@ -7,9 +7,11 @@ author_profile: true
 
 ## Youth exchange in Vilnius, Lithuania (5–14 August 2016)
 
-In August 2016 I took part in an Erasmus+ youth exchange, funded by the European Union, in Vilnius, Lithuania. It was coordinated by the Spanish association AFAIJ and run in collaboration with the NGO _Lobių dirbtuvės_ ("Atelier of Treasures") and Neris Regional Park.
+In August 2016 I took part in an Erasmus+ youth exchange, funded by the European Union, in Vilnius, Lithuania. It was coordinated by AFAIJ, a Spanish non-profit that promotes young people's development through volunteering, international exchanges and intercultural learning. It was run in collaboration with the Neris Regional Park and the Lithuanian NGO _Lobių dirbtuvės_ ("Atelier of Treasures"), a social wood workshop where people with intellectual disabilities work alongside craftspeople and volunteers, building skills, independence and a sense of community.
 
-The aim was to connect with one another. Our group brought together participants from Spain, Portugal, North Macedonia, Turkey and, of course, our Lithuanian hosts.
+The exchange was about learning to care for one another and for our surroundings. Through shared activities, we explored the importance of helping each other and the value of integrity, honesty, solidarity, and respect. Looking after the environment was part of this too, which is why we spent a day collecting litter in the park.
+
+Our group brought together participants from Spain, Portugal, North Macedonia, Turkey and, of course, our Lithuanian hosts.
 
 ### Life in Neris Regional Park
 
@@ -18,8 +20,6 @@ We spent five days surrounded by nature, camping in the park. We did plenty of h
 ### Back in the city
 
 In Vilnius, we shared games and activities with children with disabilities. We also organised a food market to raise funds for the NGO.
-
-## Photo gallery
 
 ## Photo gallery
 
