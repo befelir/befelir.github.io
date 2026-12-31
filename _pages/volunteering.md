@@ -7,7 +7,7 @@ author_profile: true
 
 ## Youth exchange in Vilnius, Lithuania (5–14 August 2016)
 
-In August 2016 I took part in an Erasmus+ youth exchange, funded by the European Union, in Vilnius. It was coordinated by the Spanish association [AFAIJ](http://www.afaij.org) and run in collaboration with the NGO [Lobių dirbtuvės](https://www.facebook.com/kuriamlobius) ("Atelier of Treasures") and Neris Regional Park (Neries regioninis parkas).
+In August 2016 I took part in an Erasmus+ youth exchange, funded by the European Union, in Vilnius, Lithuania. It was coordinated by the Spanish association AFAIJ and run in collaboration with the NGO _Lobių dirbtuvės_ ("Atelier of Treasures") and Neris Regional Park.
 
 The aim was to connect with one another. Our group brought together participants from Spain, Portugal, North Macedonia, Turkey and, of course, our Lithuanian hosts.
 
@@ -21,29 +21,49 @@ In Vilnius, we shared games and activities with children with disabilities. We a
 
 ## Photo gallery
 
-![Group photo of the exchange participants](/images/vilnius-group-01.jpg)
-*Our group*
+## Photo gallery
 
-![Participants working on wood crafts](/images/vilnius-woodcraft.jpg)
-*Working on our wood crafts*
+<figure style="width: 500px; max-width: 100%;">
+  <img src="/images/vilnius-group-01.jpg" alt="Group photo of the exchange participants">
+  <figcaption>Our group in Vilnius, August 2016.</figcaption>
+</figure>
 
-![Workshop with woodworking tools](/images/vilnius-the-building.jpg)
-*The workshop and its woodworking tools*
+<figure style="width: 500px; max-width: 100%;">
+  <img src="/images/vilnius-woodcraft.jpg" alt="Participants working on wood crafts">
+  <figcaption>Working on our wood crafts.</figcaption>
+</figure>
 
-![The workshop building seen from outside](/images/vilnius-Lobių-dirbtuvės.jpg)
-*Lobių dirbtuvės from outside*
+<figure style="width: 500px; max-width: 100%;">
+  <img src="/images/vilnius-the-building.jpg" alt="Workshop with woodworking tools">
+  <figcaption>The workshop and its woodworking tools.</figcaption>
+</figure>
 
-![Tents at the camp](/images/vilnius-camp.jpg)
-*Our tents*
+<figure style="width: 250px; max-width: 100%;">
+  <img src="/images/vilnius-Lobių-dirbtuvės.jpg" alt="The workshop building seen from outside">
+  <figcaption><em>Lobių dirbtuvės</em> from outside.</figcaption>
+</figure>
 
-![View of the camp site](/images/vilnius-camp-2.jpg)
-*The camp site*
+<figure style="width: 250px; max-width: 100%;">
+  <img src="/images/vilnius-camp.jpg" alt="Tents at the camp">
+  <figcaption>Our tents in Neris Regional Park.</figcaption>
+</figure>
 
-![Skewers cooking over embers](/images/vilnius-cooking.jpg)
-*Cooking skewers over the embers*
+<figure style="width: 250px; max-width: 100%;">
+  <img src="/images/vilnius-camp-2.jpg" alt="View of the camp site">
+  <figcaption>The camp site.</figcaption>
+</figure>
 
-![Participants playing games in the centre](/images/vilnius-games.jpg)
-*Games at the centre*
+<figure style="width: 500px; max-width: 100%;">
+  <img src="/images/vilnius-cooking.jpg" alt="Skewers cooking over embers">
+  <figcaption>Cooking skewers over the embers.</figcaption>
+</figure>
 
-![Participants at the food market](/images/vilnius-food-market.jpg)
-*Our fundraising food market*
+<figure style="width: 500px; max-width: 100%;">
+  <img src="/images/vilnius-games.jpg" alt="Participants playing games in the centre">
+  <figcaption>Games at the centre.</figcaption>
+</figure>
+
+<figure style="width: 500px; max-width: 100%;">
+  <img src="/images/vilnius-food-market.jpg" alt="Participants at the food market">
+  <figcaption>Our fundraising food market.</figcaption>
+</figure>
