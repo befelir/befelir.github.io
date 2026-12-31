@@ -19,12 +19,13 @@ main:
     
   - title: "Portfolio"
     url: /portfolio/
+    
+  - title: "Volunteering"
+    url: /volunteering/
 
   - title: "Short tales"
     url: /tales/
-
-  - title: "Volunteering"
-    url: /volunteering/        
+        
   #- title: "Blog Posts"
   #  url: /year-archive/
     
